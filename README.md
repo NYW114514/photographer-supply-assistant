@@ -2,6 +2,12 @@
 
 帮助赛事影像运营在赛前测算人手需求，生成受预算、技能和档期限制的排班建议，并识别缺口。
 
+## 在线体验
+
+https://photo-staffing-nyw.streamlit.app/
+
+无需登录。云端使用 Python 3.13，依赖版本见 requirements.txt。
+
 ## 本地启动
 
 需要 Python 3.10 或以上版本。在此目录执行：
