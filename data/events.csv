@@ -1,0 +1,7 @@
+﻿event_id,city,event_date,participants,course_km,time_window_hours,night_race,difficulty
+E001,广州,2026-09-06,5000,42,4,no,4
+E002,深圳,2026-09-13,4200,21,3,no,3
+E003,珠海,2026-09-20,2800,21,3,no,2
+E004,广州,2026-10-11,5200,42,4,no,4
+E005,深圳,2026-10-18,4500,42,4,no,3
+E006,广州,2026-11-01,6000,42,4,yes,5

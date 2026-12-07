@@ -1,0 +1,22 @@
+{
+  "coverage_target": 0.85,
+  "photos_per_covered_user": 3,
+  "usable_rate_target": 0.60,
+  "raw_photos_per_hour": 2200,
+  "daylight_usable_rate": 0.70,
+  "night_usable_rate_penalty": 0.05,
+  "full_marathon_course_km_min": 40,
+  "full_marathon_factor": 1.30,
+  "budget_per_photographer": 700,
+  "risk_rating_threshold": 3.5,
+  "high_difficulty_threshold": 4,
+  "activation_inactive_days": 30,
+  "activation_days_cap": 180,
+  "assignment_weights": {
+    "rating": 40,
+    "activation": 35,
+    "city": 15,
+    "skill": 10
+  },
+  "demo_as_of_date": "2026-08-31"
+}
